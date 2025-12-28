@@ -108,7 +108,7 @@ samples = [
     "This movie was absolutely amazing!",
     "Worst film I have ever watched",
     "The movie was okay but not great",
-    "I would never recommend this movie"
+    "This is worst movie ever made",
 ]
 
 print("\nSample Predictions:")
